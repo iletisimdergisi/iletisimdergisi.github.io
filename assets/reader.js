@@ -1,7 +1,8 @@
 (() => {
   'use strict';
   const $ = (id) => document.getElementById(id);
-  const issue = new URLSearchParams(location.search).get('sayi') === '01' ? '01' : '02';
+  const param = new URLSearchParams(location.search).get('sayi');
+  const issue = ['01', '02', '03'].includes(param) ? param : '03';
   const base = `assets/sayi-${issue}`;
   const status = $('reader-status');
   const reader = $('reader');
