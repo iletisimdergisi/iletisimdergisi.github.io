@@ -75,7 +75,7 @@
     .latest-grid { margin-top: 2.5rem; display: grid; grid-template-columns: .7fr 1.3fr; gap: clamp(2rem,6vw,6rem); }
     .latest-cover { position: relative; }
     .latest-cover img { box-shadow: 18px 22px 0 var(--yellow); }
-    .latest-cover::before { content: "02"; position: absolute; z-index: 2; right: -1.2rem; top: -2.2rem; font-family: var(--serif); font-size: 8rem; line-height: 1; color: var(--red); }
+    .latest-cover::before { content: "03"; position: absolute; z-index: 2; right: -1.2rem; top: -2.2rem; font-family: var(--serif); font-size: 8rem; line-height: 1; color: var(--red); }
     .latest-copy { display: flex; flex-direction: column; justify-content: space-between; padding: 1rem 0; }
     .latest-copy h3 { margin: 0; font-family: var(--serif); font-size: clamp(2.5rem,5vw,5.2rem); line-height: .95; font-weight: 500; }
     .latest-copy .lead { max-width: 650px; font-size: 1.12rem; }
@@ -96,10 +96,10 @@
     .archive-intro { padding: clamp(3rem,6vw,6rem) clamp(1.2rem,5vw,5rem); background: var(--ink); color: white; display: flex; flex-direction: column; justify-content: space-between; }
     .archive-intro h2 { margin: 1rem 0; font-family: var(--serif); font-size: clamp(3.2rem,7vw,7rem); font-weight: 500; letter-spacing: -.06em; line-height: .9; }
     .archive-intro p { max-width: 480px; }
-    .covers { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: clamp(2rem,5vw,5rem); align-items: end; }
-    .cover-card:nth-child(2) { transform: translateY(-2rem); }
+    .covers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; padding: clamp(2rem,4vw,4rem); align-items: end; }
+    .cover-card:nth-child(2) { transform: translateY(-1.5rem); }
     .cover-card img { border: 1px solid var(--ink); }
-    .cover-meta { display: flex; justify-content: space-between; gap: .5rem; margin-top: .8rem; font-size: .78rem; text-transform: uppercase; letter-spacing: .08em; }
+    .cover-meta { display: flex; justify-content: space-between; gap: .5rem; margin-top: .8rem; font-size: .72rem; text-transform: uppercase; letter-spacing: .06em; }
 
     .join { position: relative; padding: clamp(5rem,10vw,10rem) clamp(1.2rem,5vw,5rem); background: var(--yellow); overflow: hidden; }
     .join::after { content: "YANKI"; position: absolute; right: -1rem; bottom: -4rem; font-family: var(--serif); font-size: clamp(9rem,24vw,25rem); line-height: .75; color: rgba(17,17,15,.07); pointer-events: none; }
@@ -148,8 +148,8 @@
       .article { grid-template-columns: 2rem 1fr; }
       .article small { grid-column: 2; }
       .section-item { grid-template-columns: 2.3rem 1fr auto; gap: 1rem; }
-      .covers { gap: 1rem; }
-      .cover-card:nth-child(2) { transform: translateY(-1rem); }
+      .covers { grid-template-columns: 1fr; gap: 1.5rem; }
+      .cover-card:nth-child(2) { transform: none; }
       .footer-grid { grid-template-columns: 1fr; }
       .copyright { flex-direction: column; }
     }
@@ -173,19 +173,19 @@
       <section class="hero" id="ana">
         <div class="hero-copy">
           <div>
-            <p class="eyebrow">Bağımsız öğrenci sesi · Sayı 02</p>
+            <p class="eyebrow">Bağımsız öğrenci sesi · Sayı 03</p>
             <div class="masthead" aria-label="İletişim">İLET<span class="red">“İŞ”</span>İM</div>
             <p class="motto">Sözle başlar,<br>ruhla yankılanır.</p>
           </div>
           <div class="hero-bottom">
             <p class="intro">Çankaya Üniversitesinin farklı bölümlerinden öğrencilerin fikirlerini, gözlemlerini ve hikâyelerini buluşturan dergi. <strong>Bölümün ne olursa olsun, burada senin sözüne de yer var.</strong></p>
-            <div class="hero-actions"><a class="button button--dark" href="oku.html?sayi=02">Son Sayıyı Oku ↗</a><a class="button" href="yazar-ol.html">Yazar Ol</a></div>
+            <div class="hero-actions"><a class="button button--dark" href="oku.html?sayi=03">Son Sayıyı Oku ↗</a><a class="button" href="yazar-ol.html">Yazar Ol</a></div>
           </div>
-          <div class="issue-mark">02<br>2026</div>
+          <div class="issue-mark">03<br>2026</div>
         </div>
-        <a class="hero-cover" href="oku.html?sayi=02" aria-label="Bahar 2026 ikinci sayıyı oku">
-          <img src="assets/sayi-02-kapak.png" alt="İletişim Dergisi Bahar 2026 Sayı 2 kapağı, Betül Mardin">
-          <div class="cover-label"><div><span>Son sayı</span><strong>Bahar 2026</strong></div><div>Okumaya başla ↗</div></div>
+        <a class="hero-cover" href="oku.html?sayi=03" aria-label="Güz 2026-2027 üçüncü sayıyı oku">
+          <img src="assets/sayi-03-kapak.png" alt="İletişim Dergisi Güz 2026-2027 Sayı 3 kapağı, Marshall McLuhan">
+          <div class="cover-label"><div><span>Son sayı</span><strong>Güz 2026-2027</strong></div><div>Okumaya başla ↗</div></div>
         </a>
       </section>
 
@@ -200,15 +200,15 @@
       <section class="latest" id="son-sayi">
         <div class="section-head"><h2>Son sayı</h2><p>İletişim, reklam, medya, kampüs yaşamı, kültür ve öğrenci deneyimleri tek bir sayıda, farklı seslerle buluşuyor.</p></div>
         <div class="latest-grid">
-          <a class="latest-cover" href="oku.html?sayi=02"><img src="assets/sayi-02-kapak.png" alt="İletişim Dergisi ikinci sayı kapağı"></a>
+          <a class="latest-cover" href="oku.html?sayi=03"><img src="assets/sayi-03-kapak.png" alt="İletişim Dergisi üçüncü sayı kapağı"></a>
           <div class="latest-copy">
-            <div><p class="eyebrow">Bahar 2026 · Kapaktaki Kadın</p><h3>Bir mesleğin doğuşu: Betül Mardin ve Türkiye’de PR devrimi</h3><p class="lead">Türkiye’de iletişim tarihinden güncel yapay zekâ tartışmalarına; Çankaya’dan yükselen öğrenci projelerinden kültür ve sanat yazılarına uzanan zengin bir yankı.</p></div>
+            <div><p class="eyebrow">Güz 2026-2027 · Kapaktaki İsim</p><h3>Marshall McLuhan: Mesajın ötesini gören adam</h3><p class="lead">İletişim kuramlarından kriz iletişimine; Çankaya’daki öğrenci topluluklarından sinema, edebiyat, mimari ve spor yazılarına uzanan zengin bir yankı.</p></div>
             <div class="articles" id="yazilar">
-              <div class="article"><span>01</span><b>İletişim ve Fikir Emperyalizmi</b><small>PR & AD</small></div>
-              <div class="article"><span>02</span><b>Bir Sihirbazın Şapkasından Fatura Çıkarma Hikâyesi</b><small>PR & AD</small></div>
-              <div class="article"><span>03</span><b>Gerçek İnsan Bitti mi? AI Influencer’lar</b><small>Yaşam</small></div>
+              <div class="article"><span>01</span><b>Dört Ulusu Kurtardı, Paramount’u Kurtaramadı: Avatar’ın Kriz İletişimi Sınavı</b><small>PR & AD</small></div>
+              <div class="article"><span>02</span><b>Hepsi’den Manifest’e: Türkiye Grup Kültürünü Yeniden mi Keşfediyor?</b><small>PR & AD</small></div>
+              <div class="article"><span>03</span><b>Bir Zamanlar Sinemanın Büyüsü Vardı: Hollywood Hayal Kurmayı mı Unuttu?</b><small>Yaşam</small></div>
             </div>
-            <div class="hero-actions"><a class="button button--dark" href="oku.html?sayi=02">Dergiyi Oku ↗</a><a class="button" href="sayilar.html">Tüm Sayılar</a></div>
+            <div class="hero-actions"><a class="button button--dark" href="oku.html?sayi=03">Dergiyi Oku ↗</a><a class="button" href="sayilar.html">Tüm Sayılar</a></div>
           </div>
         </div>
       </section>
@@ -224,8 +224,9 @@
       </section>
 
       <section class="archive" id="sayilar">
-        <div class="archive-intro"><div><p class="eyebrow">Arşiv / 2025—2026</p><h2>İki sayı.<br>Tek bir yankı.</h2></div><p>İletişim’in yayın yolculuğunu keşfet. Her kapak, iletişim tarihinden bir ismi; her sayı, Çankaya’dan yeni sesleri bir araya getiriyor.</p></div>
+        <div class="archive-intro"><div><p class="eyebrow">Arşiv / 2025—2027</p><h2>Üç sayı.<br>Tek bir yankı.</h2></div><p>İletişim’in yayın yolculuğunu keşfet. Her kapak, iletişim tarihinden bir ismi; her sayı, Çankaya’dan yeni sesleri bir araya getiriyor.</p></div>
         <div class="covers">
+          <a class="cover-card" href="oku.html?sayi=03"><img src="assets/sayi-03-kapak.png" alt="İletişim Dergisi Sayı 3"><div class="cover-meta"><span>Sayı 03</span><span>Güz 2026-2027 ↗</span></div></a>
           <a class="cover-card" href="oku.html?sayi=02"><img src="assets/sayi-02-kapak.png" alt="İletişim Dergisi Sayı 2"><div class="cover-meta"><span>Sayı 02</span><span>Bahar 2026 ↗</span></div></a>
           <a class="cover-card" href="oku.html?sayi=01"><img src="assets/sayi-01-kapak.png" alt="İletişim Dergisi Sayı 1"><div class="cover-meta"><span>Sayı 01</span><span>Ocak 2025 ↗</span></div></a>
         </div>
